@@ -6,9 +6,9 @@ Start of the file is all of the definitions for defining what the statements in 
 The actual code portion slightly written in PStricks but also with some extra user and standard provided commands.
 
 # Grammar of pngrtrppr:
-for loop is implemented as follows with parenthesis denoting things that will be changed: </br>
-    for (iteration variable name) in (start, end, new iteration variable after each run): </br>
-    : Operations </br>
+for loop is implemented as follows with parenthesis denoting things that will be changed <br />
+    for (iteration variable name) in (start, end, new iteration variable after each run): <br />
+    : Operations <br />
     : Operations </br>
     : Operations </br>
     end </br>
