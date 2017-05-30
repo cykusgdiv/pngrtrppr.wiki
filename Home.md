@@ -8,9 +8,9 @@ The actual code portion slightly written in PStricks but also with some extra us
 # Grammar of pngrtrppr:
 for loop is implemented as follows with parenthesis denoting things that will be changed <br />
     for (iteration variable name) in (start, end, new iteration variable after each run): <br />
-    : Operations <br />
-    : Operations <br />
-    : Operations <br />
+    : (Operations) <br />
+    : (Operations) <br />
+    : (Operations) <br />
     end <br />
 
 
