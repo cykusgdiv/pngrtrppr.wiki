@@ -62,8 +62,10 @@ _bool_ is for a boolean value
 
 _equation_ is for equations which behave like functions, but they have a string printable representation such as "x^2+y" but can also output a value given values for those parameters. 
 
-_func _is for functions which basically stores what function needs to be called. The function can be utilized by saying if f is a function which takes 2 integers and a string: f(1,2,"3");
+_func_ is for functions which basically stores what function needs to be called. The function can be utilized by saying if f is a function which takes 2 integers and a string: f(1,2,"3");
 
+
+***
 
 You do not have to worry about assigning types as they are automatically assigned, though if you need to specify what type you want something to be, then the type name and parenthesis convert an expression to a specific type. For instance:
 
