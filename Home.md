@@ -54,7 +54,7 @@ _int_ for integer values
 
 _float_ for real number values
 
-_comp_ is for complex number values(for example 8+5i)
+_cplx_ is for complex number values(for example 8+5i)
 
 _string_ is for strings of characters and what would be written to the PStricks and latex file
 
